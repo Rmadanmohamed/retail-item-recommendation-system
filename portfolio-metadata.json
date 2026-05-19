@@ -1,0 +1,12 @@
+{
+  "repo": "retail-item-recommendation-system",
+  "title": "Retail Item Recommendation System",
+  "category": "AI-ML-Projects",
+  "description": "A recommender-system notebook using transactional retail data, user-item matrices, cosine similarity, and recommendation evaluation.",
+  "topics": [
+    "recommendation-system",
+    "collaborative-filtering",
+    "machine-learning",
+    "python"
+  ]
+}
